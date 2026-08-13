@@ -1,0 +1,24 @@
+# Secrets — never commit. `11` held a plaintext private key and an RPC API key.
+11
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Foundry
+out/
+cache/
+broadcast/
+!broadcast/**/dry-run/
+
+# 内部工作材料与部署/运营过程, 不对外开源
+# 公开仓库只放合约源码 + 测试 + 构建配置
+UNISWAP-ALLOWLIST.md
+ALPHA-LISTING.md
+script/
+archive/
+.env.example
+
+# OS
+.DS_Store
