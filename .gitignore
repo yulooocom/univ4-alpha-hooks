@@ -16,6 +16,9 @@ broadcast/
 # 公开仓库只放合约源码 + 测试 + 构建配置
 UNISWAP-ALLOWLIST.md
 ALPHA-LISTING.md
+ALPHA-LISTING-V2.md
+DEPLOYMENTS.md
+HOOKS-*.md
 script/
 archive/
 .env.example

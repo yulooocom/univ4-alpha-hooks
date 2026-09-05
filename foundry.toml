@@ -4,5 +4,9 @@ out = "out"
 libs = ["lib"]
 optimizer = true
 optimizer_runs = 200
+# Pinned to what every deployed hook (BSC and Robinhood Chain) was compiled with, so a fresh
+# clone reproduces the verified bytecode and metadata exactly.
+solc_version = "0.8.26"
+evm_version = "cancun"
 
 # See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
